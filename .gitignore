@@ -1,0 +1,11 @@
+# Project-specific exclusions for GroseLindsay2026JPO
+GroseLindsay2026JPO/Interleaving_paper-main/
+GroseLindsay2026JPO/Interleaving_paper-main.zip
+GroseLindsay2026JPO/*.tar.gz
+GroseLindsay2026JPO/*.pdf
+GroseLindsay2026JPO/em_apex_9970.nc
+
+# MATLAB/editor byproducts
+*.asv
+*.m~
+.DS_Store
